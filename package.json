@@ -1,0 +1,25 @@
+{
+  "name": "multisig-wallet",
+  "version": "1.0.0",
+  "description": "Multi-Signature Wallet with Frontend Interface",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "node": "hardhat node",
+    "frontend-test": "node test-frontend.js"
+  },
+  "keywords": ["ethereum", "multisig", "wallet", "hardhat"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0",
+    "hardhat-gas-reporter": "^1.0.9",
+    "solidity-coverage": "^0.8.5"
+  },
+  "dependencies": {
+    "ethers": "^6.15.0"
+  }
+} 
